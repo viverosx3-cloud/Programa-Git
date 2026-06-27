@@ -1,0 +1,93 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f5f0f7;
+    text-align:center;
+}
+
+header{
+    background:#8e44ad;
+    color:white;
+    padding:30px;
+}
+
+h2{
+    margin:30px 0;
+    color:#8e44ad;
+}
+
+.producto{
+    display:inline-block;
+    width:250px;
+    background:white;
+    margin:15px;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.producto img{
+    width:200px;
+    height:200px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.producto h3{
+    margin-top:10px;
+}
+
+.producto p{
+    margin-top:10px;
+    font-weight:bold;
+}
+
+.contacto{
+    margin-top:40px;
+}
+
+form{
+    width:350px;
+    margin:auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+input,
+textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+
+button{
+    width:100%;
+    background:#8e44ad;
+    color:white;
+    border:none;
+    padding:12px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+button:hover{
+    background:#6c3483;
+}
+.whatsapp{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    font-size: 30px;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+}
